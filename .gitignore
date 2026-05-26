@@ -1,0 +1,24 @@
+# API cache — contains fetched match data, regenerated automatically
+ucl_matches_cache.json
+
+# Output plots — generated on each run
+*.png
+
+# Environment
+.env
+venv/
+ucl_env/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
